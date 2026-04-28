@@ -1,0 +1,165 @@
+Analyzing kiba_robot...                                         
+
+warning - Unused import: 'package:flutter_localizations/flutter_localizations.dart' - lib\main.dart:5:8 - unused_import
+   info - The imported package 'equatable' isn't a dependency of the importing package - lib\models\ai_state.dart:1:8 - depend_on_referenced_packages
+warning - Unused import: 'dart:ui' - lib\models\ai_state.dart:2:8 - unused_import
+warning - Unused import: 'dart:convert' - lib\models\robot_feedback.dart:1:8 - unused_import
+   info - Unnecessary braces in a string interpolation - lib\models\robot_profile.dart:136:49 - unnecessary_brace_in_string_interps
+   info - Redundant initialization to 'null' - lib\models\settings_new.dart:89:5 - avoid_init_to_null
+   info - Redundant initialization to 'null' - lib\models\settings_new.dart:90:5 - avoid_init_to_null
+warning - Unnecessary cast - lib\providers\camera_provider.dart:21:19 - unnecessary_cast
+warning - The '!' will have no effect because the receiver can't be null - lib\providers\camera_provider.dart:23:33 - unnecessary_non_null_assertion
+   info - Unnecessary use of string interpolation - lib\screens\analytics_screen.dart:43:21 - unnecessary_string_interpolations
+   info - Unnecessary use of string interpolation - lib\screens\analytics_screen.dart:167:23 - unnecessary_string_interpolations
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\camera_screen_new.dart:113:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\camera_screen_new.dart:135:44 - deprecated_member_use
+   info - The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\control_screen.dart:3:8 - unnecessary_import
+warning - Unused import: '../models/robot_preset.dart' - lib\screens\control_screen.dart:6:8 - unused_import
+warning - Unused import: '../widgets/industrial/quick_actions_panel.dart' - lib\screens\control_screen.dart:20:8 - unused_import
+  error - The method 'QuickActionsPanel' isn't defined for the type '_ControlScreenState' - lib\screens\control_screen.dart:91:30 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:130:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:147:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:149:73 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:206:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:208:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:244:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:246:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:301:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:349:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:697:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:699:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:739:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:816:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen.dart:818:43 - deprecated_member_use
+   info - The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\screens\control_screen_enterprise.dart:3:8 - unnecessary_import
+warning - Unused import: '../widgets/mjpeg_stream_widget.dart' - lib\screens\control_screen_enterprise.dart:13:8 - unused_import
+warning - Unused import: '../widgets/servo_controls/servo_slider.dart' - lib\screens\control_screen_enterprise.dart:19:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:109:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:153:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:155:61 - deprecated_member_use
+  error - The method 'clearError' isn't defined for the type 'RobotControlNotifier' - lib\screens\control_screen_enterprise.dart:173:78 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:195:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:242:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:306:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:394:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:397:64 - deprecated_member_use
+  error - The named parameter 'isEmergencyStopped' is required, but there's no corresponding argument - lib\screens\control_screen_enterprise.dart:420:11 - missing_required_argument
+  error - The named parameter 'onServoAngleChanged' is required, but there's no corresponding argument - lib\screens\control_screen_enterprise.dart:420:11 - missing_required_argument
+  error - The named parameter 'onAngleChanged' isn't defined - lib\screens\control_screen_enterprise.dart:424:13 - undefined_named_parameter
+  error - The named parameter 'onIncrement' isn't defined - lib\screens\control_screen_enterprise.dart:427:13 - undefined_named_parameter
+  error - The named parameter 'onDecrement' isn't defined - lib\screens\control_screen_enterprise.dart:430:13 - undefined_named_parameter
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\control_screen_enterprise.dart:481:30 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:503:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:565:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:567:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:615:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:639:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:669:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:704:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:740:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:743:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:763:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:786:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:791:88 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:792:88 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:891:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:894:82 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:900:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:913:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:919:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:928:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:962:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:965:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:974:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\control_screen_enterprise.dart:999:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard_screen.dart:119:68 - deprecated_member_use
+warning - The declaration '_getSmokeColor' isn't referenced - lib\screens\dashboard_screen.dart:469:9 - unused_element
+   info - Don't use 'BuildContext's across async gaps - lib\screens\login_screen.dart:43:18 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\login_screen.dart:44:26 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\logs_screen.dart:21:36 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\settings_screen.dart:60:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\settings_screen.dart:72:9 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\settings_screen.dart:92:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\settings_screen.dart:104:9 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\settings_screen.dart:138:7 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\settings_screen.dart:245:15 - deprecated_member_use
+warning - Unused import: '../models/settings_new.dart' - lib\screens\settings_screen_new.dart:5:8 - unused_import
+warning - The left operand can't be null, so the right operand is never executed - lib\screens\settings_screen_new.dart:147:28 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed - lib\screens\settings_screen_new.dart:148:34 - dead_null_aware_expression
+  error - Too many positional arguments: 0 expected, but 1 found - lib\screens\settings_screen_new.dart:149:23 - extra_positional_arguments_could_be_named
+warning - The left operand can't be null, so the right operand is never executed - lib\screens\settings_screen_new.dart:150:146 - dead_null_aware_expression
+   info - Unnecessary 'const' keyword - lib\screens\settings_screen_new.dart:160:30 - unnecessary_const
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\welcome_screen.dart:61:53 - deprecated_member_use
+warning - Duplicate import - lib\services\ai_vision_service.dart:2:8 - duplicate_import
+   info - The private field _discoveredDevices could be 'final' - lib\services\bluetooth_control_service.dart:34:29 - prefer_final_fields
+   info - The constant name 'SERVICE_UUID' isn't a lowerCamelCase identifier - lib\services\bluetooth_control_service.dart:36:23 - constant_identifier_names
+   info - The constant name 'CHARACTERISTIC_UUID' isn't a lowerCamelCase identifier - lib\services\bluetooth_control_service.dart:37:23 - constant_identifier_names
+   info - 'isAvailable' is deprecated and shouldn't be used. Use isSupported instead - lib\services\bluetooth_control_service.dart:53:32 - deprecated_member_use
+   info - 'name' is deprecated and shouldn't be used. Use platformName instead - lib\services\bluetooth_control_service.dart:73:28 - deprecated_member_use
+   info - 'name' is deprecated and shouldn't be used. Use platformName instead - lib\services\bluetooth_control_service.dart:73:55 - deprecated_member_use
+   info - Uses 'await' on an instance of 'List<BluetoothDevice>', which is not a subtype of 'Future' - lib\services\bluetooth_control_service.dart:105:25 - await_only_futures
+   info - The constant name 'SERVICE_UUID' isn't a lowerCamelCase identifier - lib\services\enterprise_ble_service.dart:49:23 - constant_identifier_names
+   info - The constant name 'WRITE_CHAR_UUID' isn't a lowerCamelCase identifier - lib\services\enterprise_ble_service.dart:50:23 - constant_identifier_names
+   info - The constant name 'NOTIFY_CHAR_UUID' isn't a lowerCamelCase identifier - lib\services\enterprise_ble_service.dart:51:23 - constant_identifier_names
+   info - The constant name 'COMMAND_TIMEOUT' isn't a lowerCamelCase identifier - lib\services\enterprise_ble_service.dart:52:25 - constant_identifier_names
+   info - Use interpolation to compose strings and values - lib\services\enterprise_ble_service.dart:62:51 - prefer_interpolation_to_compose_strings
+   info - Uses 'await' on an instance of 'List<BluetoothDevice>', which is not a subtype of 'Future' - lib\services\enterprise_ble_service.dart:207:23 - await_only_futures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\calibration_wizard.dart:43:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:70:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:73:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:153:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:153:71 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:206:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:208:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\diagnostics_panel.dart:223:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\emergency_stop_button.dart:131:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\emergency_stop_button.dart:138:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\emergency_stop_button.dart:178:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\fault_log_viewer.dart:112:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\fault_log_viewer.dart:116:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\fault_log_viewer.dart:142:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\fault_log_viewer.dart:148:98 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\hardware_test_panel.dart:54:115 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\hardware_test_panel.dart:60:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\hardware_test_panel.dart:60:83 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\hardware_test_panel.dart:116:65 - deprecated_member_use
+warning - Unused import: '../../models/sensor_data.dart' - lib\widgets\industrial\sensor_status_panel.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\sensor_status_panel.dart:155:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\sensor_status_panel.dart:165:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:85:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:105:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:107:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:137:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:198:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:198:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\industrial\servo_row.dart:200:43 - deprecated_member_use
+warning - The value of the local variable 'jpegStart' isn't used - lib\widgets\mjpeg_stream_widget.dart:59:11 - unused_local_variable
+warning - The value of the local variable 'jpegEnd' isn't used - lib\widgets\mjpeg_stream_widget.dart:60:11 - unused_local_variable
+warning - The '!' will have no effect because the receiver can't be null - lib\widgets\mjpeg_stream_widget.dart:74:40 - unnecessary_non_null_assertion
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\angle_control.dart:69:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\angle_control.dart:74:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\angle_control.dart:88:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\angle_control.dart:95:66 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\directional_control.dart:114:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\directional_control.dart:141:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\directional_control.dart:147:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\directional_control.dart:154:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:97:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:114:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:135:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:136:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:140:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:152:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\joystick_control.dart:187:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\movement_mode_selector.dart:25:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\movement_mode_selector.dart:28:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\movement_controls\movement_mode_selector.dart:96:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\servo_controls\preset_manager.dart:198:37 - deprecated_member_use
+warning - Unused import: 'servo_slider.dart' - lib\widgets\servo_controls\servo_panel.dart:3:8 - unused_import
+  error - The method 'ServoSlider' isn't defined for the type 'ServoPanel' - lib\widgets\servo_controls\servo_panel.dart:100:26 - undefined_method
+  error - The method 'ServoSlider' isn't defined for the type 'ServoPanel' - lib\widgets\servo_controls\servo_panel.dart:119:24 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\speed_control.dart:62:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\speed_control.dart:81:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\speed_control.dart:130:22 - deprecated_member_use
+
+161 issues found. (ran in 136.9s)

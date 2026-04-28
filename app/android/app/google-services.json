@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "515237219795",
+    "firebase_url": "https://kiba-robot-app-default-rtdb.firebaseio.com",
+    "project_id": "kiba-robot-app",
+    "storage_bucket": "kiba-robot-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515237219795:android:cf71cafd4178a476557326",
+        "android_client_info": {
+          "package_name": "com.example.kiba_robot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZinnKaHgCOQtocpiXS7gY4KRSP3VUIzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+2025-12-08T19:42:39.269Z [INFO] Initializing project configuration...
+2025-12-08T19:42:39.327Z [INFO] Project c:\Users\asmaaelsayad\kiba_robot is not a maven project, try to get java version from gradle
+2025-12-08T19:42:39.655Z [INFO] Try to get java version from gradle config files: C:\Users\asmaaelsayad\kiba_robot\android\gradle.properties,C:\Users\asmaaelsayad\kiba_robot\android\build.gradle.kts,C:\Users\asmaaelsayad\kiba_robot\android\app\build.gradle.kts
+2025-12-08T19:42:44.096Z [INFO] Project java version: 11
+2025-12-08T19:42:44.097Z [ERROR] Unsupported project type: undefined. only Maven, Maven Wrapper and Gradle Wrapper project is supported.
+2025-12-08T19:42:44.098Z [ERROR] Failed to prepare project configuration or init upgrade options: Unsupported project type: undefined. only Maven, Maven Wrapper and Gradle Wrapper project is supported. Please choose a valid supported project.
